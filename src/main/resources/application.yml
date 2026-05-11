@@ -72,3 +72,8 @@ knife4j:
         api-rule: package
         api-rule-resources:
           - com.fantasy.rabbitbi.controller
+tencent:
+  deepseek:
+    client:
+      secret-id: 你的secret-id
+      secret-key: 你的secret-key
